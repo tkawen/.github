@@ -16,6 +16,15 @@ Identity · Connect · Pay · Commerce · Knowledge · Logistics · Developer
 
 </div>
 
+## 📲 Learn for free — earn a certificate anyone can verify
+
+The **TKAWEN app** (Android & iPhone): free courses (AI, professional English, Excel, project management…), an exam, and a digital certificate of completion with a unique code and QR that any employer verifies in seconds — plus your TKAWEN ID card, an ATS-friendly CV, jobs and community.
+
+[![Get the app](https://img.shields.io/badge/get%20the%20app-tkawen.com%2Fapp-2F6BF6?style=for-the-badge)](https://tkawen.com/app?utm_source=github&utm_medium=org_profile&utm_campaign=oss_profile) [![Free courses](https://img.shields.io/badge/free%20courses-tkawen.com%2Flearn-10b981?style=for-the-badge)](https://tkawen.com/learn/courses?utm_source=github&utm_medium=org_profile&utm_campaign=oss_profile)
+
+**Open data & AI:** [AlgeriaBench](https://huggingface.co/datasets/tkawen/algeriabench) — how well do AI models know Algeria? (170 questions × AR/FR/EN, cited sources) · [all TKAWEN datasets](https://huggingface.co/tkawen) · MCP gateway for AI agents: `https://mcp.tkawen.com` (certificate verification + training search, in the official MCP registry as `com.tkawen/intelligence-gateway`).
+
+
 ---
 
 ## The platform in one paragraph
